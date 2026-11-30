@@ -1,7 +1,5 @@
 # 👋 Achmad Luthfi Afif
 
-When I'm not coding? Just digging into system design, infrastructure, or wondering how big apps handle millions of users.
-
 > "Software should make things simpler, not more complicated."
 
 ---
